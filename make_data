@@ -1,0 +1,12 @@
+import pandas as pd
+import numpy as np
+
+# Generate 100 rows of dummy features
+df = pd.DataFrame(np.random.randn(100, 5), columns=['V1','V2','V3','V4','V5'])
+
+# Add the target 'Class' column (0 or 1)
+df['Class'] = np.random.randint(0, 2, 100)
+
+# Save to CSV
+df.to_csv('creditcard.csv', index=False)
+print("Success! creditcard.csv generated.")
